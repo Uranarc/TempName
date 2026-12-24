@@ -1,0 +1,24 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE & Jupyter
+.idea/
+.ipynb_checkpoints/
+*.swp
+
+# Raw API cache & model checkpoints
+data/raw/pokeapi_cache/
+models/*.pt
+models/*.bin
+models/*.safetensors
+models/checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project exclude paths
+/models/
